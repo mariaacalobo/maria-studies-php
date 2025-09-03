@@ -1,0 +1,4 @@
+IP: 127.0.0.1
+Data e hora: 2025-05-18 16:59:12 
+Port: 56821
+URL: /php_ex/ex_11_gerar_dados.php

@@ -1,0 +1,28 @@
+<escola>
+
+    <aluno>
+
+        <nome>Maria Lobo</nome>
+        <idade>29 anos</idade>
+        <curso>Web Design</curso>
+
+    </aluno>
+
+    <aluno>
+
+        <nome>Pedro Oliveira</nome>
+        <idade>30 anos</idade>
+        <curso>Web Design</curso>
+
+    </aluno>
+
+
+    <aluno>
+
+        <nome>Zé das Couves</nome>
+        <idade>29 anos</idade>
+        <curso>Web Design</curso>
+
+    </aluno>
+
+</escola>
